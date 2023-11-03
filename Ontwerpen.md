@@ -17,7 +17,7 @@ Ik heb visueel gemaakt wat er allemaal nodig is om mijn doel over een jaar te ku
 - Ik zou beter willen worden in time management
 - Beter leren mijn focus te houden met schoolopdrachten
 - Leren om een goede datamodel structuur op te stellen
-- Ik wil leren hoe ik 
+- Ik wil leren om minder te stressen wanneer ik zelfstandig aan het werk ga wanneer iets niet werkt.
 
 <img src="https://github.com/Trisjan/choices-choices-schets-je-ontwikkeling/assets/74552944/6529e721-22ac-44d6-89c7-0b20beb6ba0b" width="50%">
 
