@@ -13,6 +13,12 @@ Ik heb een tekening gemaakt van waar ik volgend jaar wil staan. Ik zie mezelf ov
 # Wat is er nodig om mijn doel te behalen over een jaar?
 Ik heb visueel gemaakt wat er allemaal nodig is om mijn doel over een jaar te kunnen behalen. Ik moet nog dit semester halen en in semester 4 mag ik meelopen met CMD en dan ga ik de meesterproef doen. Dat zal een groot obstakel zijn. Als ik zelf mag kiezen wat ik ga maken voor de meesterproef dan zou ik graag een webshop willen maken van een kledingwinkel.
 
+## Mijn leerdoelen
+- Ik zou beter willen worden in time management
+- Beter leren mijn focus te houden met schoolopdrachten
+- Leren om een goede datamodel structuur op te stellen
+- Ik wil leren hoe ik 
+
 <img src="https://github.com/Trisjan/choices-choices-schets-je-ontwikkeling/assets/74552944/6529e721-22ac-44d6-89c7-0b20beb6ba0b" width="50%">
 
 
