@@ -20,7 +20,7 @@ Ik heb visueel gemaakt wat er allemaal nodig is om mijn doel over een jaar te ku
 - Ik wil leren om minder te stressen wanneer ik zelfstandig aan het werk ga wanneer iets niet werkt.
 
 ## Overleg in duo's
-Ik heb samen met marco gezeten om te brainstormen over hoe ik het aankomende jaar kan invullen om mijn leerdoelen te behalen.
+Ik heb samen met marco gezeten om te brainstormen over hoe ik het aankomende jaar kan invullen om mijn leerdoelen te behalen. Daarnaast heb ik marco ook feedback gegeven en samen met hem gebrainstormt, dit is (hier)[https://github.com/kosterm14/choices-choices-schets-je-ontwikkeling/wiki/Tekeningen#feedback] te vinden.
 
 -Ik zou beter willen worden in time management
 
