@@ -22,6 +22,17 @@ Ik heb visueel gemaakt wat er allemaal nodig is om mijn doel over een jaar te ku
 ## Overleg in duo's
 Ik heb samen met marco gezeten om te brainstormen over hoe ik het aankomende jaar kan invullen om mijn leerdoelen te behalen.
 
+-Ik zou beter willen worden in time management
+In een vorige studie heb ik gewerkt met een agenda. Dit heeft me erg veel geholpen met het overzichtelijk houden van mijn taken en deadlines. Ik had nooit het gevoel iets te missen. Ik zou dit gaan doen als ik jou was.
+
+-Beter leren mijn focus te houden met schoolopdrachten
+Ik denk dat dit ligt aan de mensen waarmee je werkt. Ik zou of met andere mensen (waarmee je minder bekend bent waardoor het minder gezellig is) of alleen. Zo wordt je minder afgeleid.
+
+-Ik wil leren om minder te stressen wanneer ik zelfstandig aan het werk ga wanneer iets niet werkt.
+Ik denk dat je dit kan verbeteren door een beter inzicht te krijgen van je eigen capaciteiten. Zo let je de lat niet te hoog en hoef je niet te stressen.
+
+### Wat voor meesterproef ga ik doen?
+Ik denk dat het mij leuk lijkt om een webshop te maken voor een kleding type bedrijf. De site wil ik op snelheid snel maken en accessible maken voor iedereen. Ik ben zelf iemand die van kleding houdt en vind een mooie moderne website belangrijk bij het surven op de website van een kledingwinkel.
 
 
 <img src="https://github.com/Trisjan/choices-choices-schets-je-ontwikkeling/assets/74552944/6529e721-22ac-44d6-89c7-0b20beb6ba0b" width="50%">
